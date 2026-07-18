@@ -1,3 +1,31 @@
+# 🤖 M.A.R.-I.O
+
+## Multi-Agent Requisition & Inventory Orchestrator
+
+M.A.R.-I.O is an AI-powered inventory and requisition management system that automates purchase requests, stock tracking, approvals, and supplier management using multiple intelligent agents.
+
+## Features
+
+- 📦 Inventory Management
+- 🤖 Multi-Agent AI Workflow
+- 📋 Purchase Requisition
+- 📊 Dashboard & Analytics
+- 🔔 Smart Notifications
+- 👥 User Authentication
+- 📁 Supplier Management
+
+## Technologies Used
+
+- React
+- TypeScript
+- Vite
+- Node.js
+- SQLite
+
+## Team
+
+Developed during a Hackathon by our team.
+
 # get-proto <sup>[![Version Badge][npm-version-svg]][package-url]</sup>
 
 [![github actions][actions-image]][actions-url]
