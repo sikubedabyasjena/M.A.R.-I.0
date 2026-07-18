@@ -1,0 +1,6 @@
+{
+  "name": "M.A.R.&I.O. System",
+  "description": "Modern Automated Reordering & Inventory Operations System. Featuring real-time component tracing, multi-zone warehouse routing, dynamic cycle-counting calibration, and automated approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
